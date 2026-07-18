@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Special Day For Malak ❤️</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:Tahoma, Arial, sans-serif;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:
+    linear-gradient(135deg,#160b22,#4b203f,#120817);
+    color:white;
+    overflow-x:hidden;
+}
+
+.page{
+    display:none;
+    min-height:100vh;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+
+.page.active{
+    display:flex;
+    animation:fade 1s ease;
+}
+
+.card{
+    width:100%;
+    max-width:650px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    padding:35px 25px;
+    text-align:center;
+    box-shadow:0 0 40px rgba(255,180,220,.25);
+}
+
+h1{
+    font-size:38px;
+}
+
+h2{
+    font-size:30px;
+}
+
+p{
+    font-size:19px;
+    line-height:2;
+}
+
+button{
+    background:#ffc1da;
+    color:#40152d;
+    border:none;
+    border-radius:50px;
+    padding:15px 35px;
+    margin:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    font-size:65px;
+    animation:pulse 1.5s infinite;
+}
+
+.photos{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:25px 0;
+}
+
+.photos img{
+    width:45%;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(255,255,255,.3);
+}
+
+.choice{
+    width:90%;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+audio{
+    display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<audio id="music" src="music/music.mp3"></audio>
+
+<!-- الصفحة الأولى -->
+
+<section class="page active" id="page1">
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>A Special Day For Malak</h1>
+
+<p>
+في يوم مميز زي ده...
+كان لازم يكون فيه حاجة مخصوص لشخص مميز.
+</p>
+
+<button onclick="playMusic()">
+🎵 تشغيل الموسيقى
+</button>
+
+<br>
+
+<button onclick="nextPage()">
+🎁 ابدئي الرحلة
+</button>
+
+</div>
+</section>
+<!-- الصفحة الثانية -->
+
+<section class="page" id="page2">
+<div class="card">
+
+<h2>اليوم... ❤️</h2>
+
+<p>
+النهارده اتولدت أجمل بنوتة في الدنيا... لاكي. ❤️
+<br><br>
+يمكن في الحياة بنقابل ناس كتير...
+لكن قليل أوي لما نقابل شخص يحسسك إن وجوده لوحده نعمة.
+<br><br>
+ولحسن حظي... كنت أنا الشخص اللي ربنا كتبه يكون جنبك.
+<br><br>
+وأجمل انتصار في حياتي، إن البنت اللي كنت أتمنى أقابلها يومًا...
+بقت هي حبيبتي.
+<br><br>
+كل سنة وإنتِ طيبة يا لاكي...
+<br><br>
+وكل سنة وأنا ممتن إن ربنا جمعني بيكي،
+وإن ضحكتك بقت جزء من أيامي.
+<br><br>
+أتمنى إن السنة الجديدة تكون مليانة فرحة ونجاح،
+وضحكة متفارقش وشك أبدًا. 🤍
+</p>
+
+<div class="photos">
+<img src="images/malak1.jpg">
+<img src="images/malak2.jpg">
+</div>
+
+<button onclick="nextPage()">
+✨ كملي الرحلة
+</button>
+
+</div>
+</section>
+
+
+<!-- الصفحة الثالثة -->
+
+<section class="page" id="page3">
+<div class="card">
+
+<h2>🎁 أول هدية</h2>
+
+<p>
+أول هدية ليكي مش حاجة تتفتح بالإيد...
+لكن دعوة من قلبي ليكي.
+<br><br>
+يارب أيامك تكون مليانة فرحة وراحة بال،
+ويرزقك ربنا نجاح يفرح قلبك،
+ويحقق لك كل حلم نفسك توصلي له.
+<br><br>
+يارب تفضلي دايمًا بنفس قلبك الجميل،
+وتفضل ضحكتك منورة حياتك وحياة كل اللي حواليكي. 🤍
+</p>
+
+<button onclick="nextPage()">
+✨ افتحي الهدية اللي بعدها
+</button>
+
+</div>
+</section>
+
+
+<!-- الصفحة الرابعة -->
+
+<section class="page" id="page4">
+<div class="card">
+
+<h2>🌹 فيه كام حاجة بحبها فيكي...</h2>
+
+<p>
+🤍 قلبك
+<br><br>
+😊 ضحكتك
+<br><br>
+✨ عفويتك
+<br><br>
+🌸 طيبة قلبك
+<br><br>
+❤️ وجودك في حياتي
+</p>
+
+<button onclick="nextPage()">
+✨ كملي
+</button>
+
+</div>
+</section>
+<!-- الصفحة الخامسة -->
+
+<section class="page" id="page5">
+<div class="card">
+
+<h2>🎮 قبل ما نكمل...</h2>
+
+<p>
+فيه 3 اختيارات، وكل واحد فيهم بيوصف شخص واحد بس...
+<br>
+مين في رأيك يستحق كل الكلام ده؟
+</p>
+
+<button class="choice" onclick="answer()">
+💎 أغلى كنز
+</button>
+
+<br>
+
+<button class="choice" onclick="answer()">
+🌍 أجمل بنت
+</button>
+
+<br>
+
+<button class="choice" onclick="answer()">
+❤️ لاكي
+</button>
+
+
+<div id="answerText" style="display:none">
+
+<p>
+إجابة صحيحة 🤍
+<br><br>
+الحقيقة إن مكنش فيه اختيار غلط...
+<br><br>
+لأن كل الطرق بتوصل لنفس الشخص.
+<br><br>
+أغلى كنز...
+وأجمل بنت...
+<br><br>
+وفي النهاية...
+<br>
+لاكي ❤️
+</p>
+
+<button onclick="nextPage()">
+✨ كملي الرحلة
+</button>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- الصفحة السادسة -->
+
+<section class="page" id="page6">
+<div class="card">
+
+<h2>🎂 احتفال عيد الميلاد</h2>
+
+<div style="font-size:60px">
+🎉✨🎉
+</div>
+
+<p>
+Happy Birthday Lucky ❤️
+<br><br>
+كل سنة وإنتِ بخير،
+ويا رب أشوف ضحكتك منورة الدنيا دايمًا.
+</p>
+
+<button onclick="nextPage()">
+✨ آخر رسالة
+</button>
+
+</div>
+</section>
+
+
+<!-- الصفحة السابعة النهاية -->
+
+<section class="page" id="page7">
+<div class="card">
+
+<h2>💌 إلى ملاك...</h2>
+
+<p>
+وجودك في حياتي من أجمل الحاجات اللي حصلتلي.
+<br><br>
+مش بس علشان أنتِ شخص بحبه،
+لكن علشان وجودك بيفرق معايا.
+<br><br>
+ضحكتك، كلامك، وطريقتك...
+كل حاجة فيكي ليها مكان خاص عندي.
+<br><br>
+أتمنى أشوفك دايمًا سعيدة،
+وأشوف كل أحلامك بتتحقق.
+<br><br>
+خليكي دايمًا بنفس قلبك الجميل وروحك الحلوة.
+<br><br>
+بحبك يا لاكي. 🤍
+<br><br>
+Happy Birthday ❤️
+<br><br>
+Made with ❤️ by Ali
+</p>
+
+</div>
+</section>
+
+
+<script>
+
+let currentPage = 1;
+
+function nextPage(){
+
+document.getElementById("page"+currentPage)
+.classList.remove("active");
+
+currentPage++;
+
+document.getElementById("page"+currentPage)
+.classList.add("active");
+
+}
+
+
+function answer(){
+
+document.getElementById("answerText")
+.style.display="block";
+
+}
+
+
+function playMusic(){
+
+let music=document.getElementById("music");
+
+music.play();
+
+}
+
+</script>
+
+
+</body>
+</html>
